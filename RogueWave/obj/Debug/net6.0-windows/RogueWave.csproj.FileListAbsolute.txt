@@ -1,0 +1,5 @@
+C:\Users\Arwe\Documents\RogueWave\obj\Debug\net6.0-windows\RogueWave.csproj.AssemblyReference.cache
+C:\Users\Arwe\Documents\RogueWave\obj\Debug\net6.0-windows\RogueWave.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arwe\Documents\RogueWave\obj\Debug\net6.0-windows\RogueWave.AssemblyInfoInputs.cache
+C:\Users\Arwe\Documents\RogueWave\obj\Debug\net6.0-windows\RogueWave.AssemblyInfo.cs
+C:\Users\Arwe\Documents\RogueWave\obj\Debug\net6.0-windows\RogueWave.csproj.CoreCompileInputs.cache
